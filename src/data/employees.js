@@ -1,8 +1,8 @@
 const employees = [
   {
     id: 1,
-    name: "Sarah Chen",
-    email: "sarah.chen@company.com",
+    name: "Aarav Neupane",
+    email: "aarav.neupane@company.com",
     department: "Marketing",
     role: "Marketing Lead",
     status: "Active",
@@ -10,8 +10,8 @@ const employees = [
   },
   {
     id: 2,
-    name: "James Wilson",
-    email: "james.wilson@company.com",
+    name: "Pratik Shrestha",
+    email: "pratik.shrestha@company.com",
     department: "Operations",
     role: "Operations Manager",
     status: "On Leave",
@@ -19,8 +19,8 @@ const employees = [
   },
   {
     id: 3,
-    name: "Maya Johnson",
-    email: "maya.johnson@company.com",
+    name: "Anjali Gurung",
+    email: "anjali.gurung@company.com",
     department: "Human Resources",
     role: "HR Generalist",
     status: "Active",
@@ -28,8 +28,8 @@ const employees = [
   },
   {
     id: 4,
-    name: "Rahul Mehta",
-    email: "rahul.mehta@company.com",
+    name: "Bibek Thapa",
+    email: "bibek.thapa@company.com",
     department: "Sales",
     role: "Sales Executive",
     status: "Active",
@@ -37,8 +37,8 @@ const employees = [
   },
   {
     id: 5,
-    name: "Priya Sharma",
-    email: "priya.sharma@company.com",
+    name: "Deepa Rai",
+    email: "deepa.rai@company.com",
     department: "Marketing",
     role: "Content Strategist",
     status: "Probation",
@@ -46,8 +46,8 @@ const employees = [
   },
   {
     id: 6,
-    name: "Carlos Mendez",
-    email: "carlos.mendez@company.com",
+    name: "Samir Bhattarai",
+    email: "samir.bhattarai@company.com",
     department: "Sales",
     role: "Account Manager",
     status: "Active",
@@ -55,8 +55,8 @@ const employees = [
   },
   {
     id: 7,
-    name: "Emily Chen",
-    email: "emily.chen@company.com",
+    name: "Nisha Karki",
+    email: "nisha.karki@company.com",
     department: "Human Resources",
     role: "Recruitment Specialist",
     status: "Active",
@@ -64,8 +64,8 @@ const employees = [
   },
   {
     id: 8,
-    name: "David Kim",
-    email: "david.kim@company.com",
+    name: "Sagar Dhakal",
+    email: "sagar.dhakal@company.com",
     department: "Operations",
     role: "Logistics Coordinator",
     status: "Probation",
@@ -73,8 +73,8 @@ const employees = [
   },
   {
     id: 9,
-    name: "Tom Foster",
-    email: "tom.foster@company.com",
+    name: "Utsav Bhandari",
+    email: "utsav.bhandari@company.com",
     department: "Marketing",
     role: "Social Media Manager",
     status: "Active",

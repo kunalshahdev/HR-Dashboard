@@ -2,9 +2,8 @@ import { useState } from "react";
 import LeaveSummary from "../components/LeaveSummary";
 import LeaveTable from "../components/LeaveTable";
 import FilterDropdown from "../components/FilterDropdown";
-import EmployeeDetailModal from "../components/EmployeeDetailModal";
+import LeaveRequestDetailModal from "../components/LeaveRequestDetailModal";
 import leaveRequestsData, { leaveTypes } from "../data/leaveRequests";
-import employees from "../data/employees";
 
 const LeaveManagementPage = () => {
   const [requests, setRequests] = useState(leaveRequestsData);
@@ -33,8 +32,7 @@ const LeaveManagementPage = () => {
   }
 
   function handleView(request) {
-    const emp = employees.find((e) => e.id === request.employeeId);
-    setViewingRequest({ ...request, employeeData: emp });
+    setViewingRequest(request);
   }
 
   return (
@@ -60,9 +58,11 @@ const LeaveManagementPage = () => {
       </div>
 
       {viewingRequest && (
-        <EmployeeDetailModal
-          employee={viewingRequest.employeeData}
+        <LeaveRequestDetailModal
+          request={viewingRequest}
           onClose={() => setViewingRequest(null)}
+          onApprove={handleApprove}
+          onReject={handleReject}
         />
       )}
     </div>

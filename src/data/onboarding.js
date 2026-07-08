@@ -1,7 +1,7 @@
 const onboardingRecords = [
   {
     id: 1,
-    name: "Priya Sharma",
+    name: "Deepa Rai",
     position: "Content Strategist",
     department: "Marketing",
     startDate: "2026-06-15",
@@ -10,7 +10,7 @@ const onboardingRecords = [
   },
   {
     id: 2,
-    name: "David Kim",
+    name: "Sagar Dhakal",
     position: "Logistics Coordinator",
     department: "Operations",
     startDate: "2026-06-22",
@@ -19,7 +19,7 @@ const onboardingRecords = [
   },
   {
     id: 3,
-    name: "Tom Foster",
+    name: "Utsav Bhandari",
     position: "Social Media Manager",
     department: "Marketing",
     startDate: "2026-07-01",
@@ -28,7 +28,7 @@ const onboardingRecords = [
   },
   {
     id: 4,
-    name: "Emily Chen",
+    name: "Nisha Karki",
     position: "Recruitment Specialist",
     department: "Human Resources",
     startDate: "2026-07-10",
@@ -37,7 +37,7 @@ const onboardingRecords = [
   },
   {
     id: 5,
-    name: "Maya Johnson",
+    name: "Anjali Gurung",
     position: "HR Generalist",
     department: "Human Resources",
     startDate: "2026-06-08",
